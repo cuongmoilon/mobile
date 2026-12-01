@@ -39,3 +39,13 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+.preview-dist/
+*.backup.js
+.env
+node_modules/
+
+.preview-dist/
+*.backup.js
+.env
+node_modules/
